@@ -12,6 +12,89 @@
 
     <script defer src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
     <script defer src="script.js"></script>
+
+    <style>
+        /* First-page profile overview */
+        .profile-overview {
+            margin-top: 30px;
+            padding: 25px;
+            background: #f8fafc;
+            border: 1px solid #e2e8f0;
+            border-radius: 12px;
+            color: #1e293b;
+            break-inside: avoid;
+        }
+
+        .profile-overview h2 {
+            font-size: 21px;
+            margin-bottom: 12px;
+            color: #312e81;
+        }
+
+        .profile-overview h3 {
+            font-size: 15px;
+            margin: 20px 0 7px;
+            color: #3730a3;
+        }
+
+        .profile-overview p {
+            font-size: 13px;
+            line-height: 1.7;
+            margin-bottom: 8px;
+        }
+
+        .profile-overview ul {
+            padding-left: 20px;
+            font-size: 13px;
+            line-height: 1.8;
+        }
+
+        .overview-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 18px;
+            margin-top: 15px;
+        }
+
+        .overview-item {
+            padding: 12px;
+            background: white;
+            border-radius: 8px;
+            border: 1px solid #e2e8f0;
+        }
+
+        .overview-item strong {
+            display: block;
+            font-size: 13px;
+            margin-bottom: 5px;
+            color: #312e81;
+        }
+
+        .overview-item span {
+            font-size: 12px;
+            line-height: 1.5;
+        }
+
+        @media print {
+            .profile-overview {
+                background: #f8fafc !important;
+                -webkit-print-color-adjust: exact;
+                print-color-adjust: exact;
+            }
+
+            .profile-overview,
+            .overview-grid,
+            .overview-item {
+                break-inside: avoid;
+            }
+        }
+
+        @media screen and (max-width: 600px) {
+            .overview-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
 </head>
 
 <body>
@@ -58,6 +141,83 @@
             </button>
         </div>
 
+        <!-- FIRST PAGE PROFILE OVERVIEW -->
+        <section class="profile-overview">
+
+            <p class="eyebrow">PERSONAL PROFILE</p>
+
+            <h2>Vignesh Poojary</h2>
+
+            <p>
+                Computer Science Engineering Student |
+                Aspiring Software Developer
+            </p>
+
+            <p>
+                I am a Computer Science Engineering student
+                interested in programming, web development
+                and emerging technologies. I enjoy learning
+                new concepts, solving problems and developing
+                practical projects. I aim to continuously
+                improve my technical knowledge and build
+                meaningful solutions through technology.
+            </p>
+
+            <h3>Career Objective</h3>
+
+            <p>
+                To pursue opportunities that allow me to
+                apply my knowledge, strengthen my technical
+                skills and contribute positively to a team
+                while continuing to learn and grow
+                professionally.
+            </p>
+
+            <div class="overview-grid">
+
+                <div class="overview-item">
+                    <strong>EDUCATION</strong>
+                    <span>
+                        B.E. / B.Tech – Computer Science Engineering
+                        <br>2024 – Present
+                    </span>
+                </div>
+
+                <div class="overview-item">
+                    <strong>LOCATION</strong>
+                    <span>
+                        Kundapura, Karnataka, India
+                    </span>
+                </div>
+
+                <div class="overview-item">
+                    <strong>TECHNICAL SKILLS</strong>
+                    <span>
+                        C · C++ · HTML · CSS · JavaScript
+                    </span>
+                </div>
+
+                <div class="overview-item">
+                    <strong>CONTACT</strong>
+                    <span>
+                        vigneshpoojary49@gmail.com
+                        <br>+91 8433676326
+                    </span>
+                </div>
+
+            </div>
+
+            <h3>Personal Strengths</h3>
+
+            <ul>
+                <li>Quick learner and adaptable</li>
+                <li>Problem-solving ability</li>
+                <li>Responsible and collaborative</li>
+                <li>Positive attitude towards learning</li>
+            </ul>
+
+        </section>
+
         <div class="resume-layout">
 
             <!-- Sidebar -->
@@ -96,7 +256,6 @@
             <!-- Main Resume Details -->
             <div class="resume-content">
 
-                <!-- Career Objective -->
                 <section class="resume-section">
 
                     <h2>Career Objective</h2>
@@ -129,9 +288,7 @@
                                 Computer Science Engineering
                             </h3>
 
-                            <p>
-                                College details to be added
-                            </p>
+                            <p>College details to be added</p>
 
                             <p class="muted">
                                 Add your semester, CGPA or
