@@ -1,0 +1,268 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Resume | Vignesh Poojary</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <script defer src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script defer src="script.js"></script>
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header class="site-header">
+        <a class="brand" href="index.html">
+            My<span>Profile</span>
+        </a>
+
+        <button class="menu-toggle" aria-label="Toggle navigation">
+            ☰
+        </button>
+
+        <nav class="nav">
+            <a href="index.html">Home</a>
+            <a class="active" href="resume.html">Resume</a>
+            <a href="biodata.html">Bio-data</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+
+    <!-- Resume Content -->
+    <main class="page-wrap">
+
+        <div class="page-heading">
+            <p class="eyebrow">CAREER SNAPSHOT</p>
+
+            <h1>My Resume</h1>
+
+            <p>
+                A concise overview of my education,
+                skills and experience.
+            </p>
+
+            <!-- Print Resume + Bio-data -->
+            <button
+                class="btn primary no-print"
+                type="button"
+                onclick="printCompleteProfile()">
+
+                Print Complete Resume & Bio-data
+
+            </button>
+        </div>
+
+        <div class="resume-layout">
+
+            <!-- Sidebar -->
+            <aside class="resume-sidebar">
+
+                <div class="mini-avatar">VP</div>
+
+                <h2>Vignesh Poojary</h2>
+
+                <p class="muted">
+                    Student / Aspiring Professional
+                </p>
+
+                <hr>
+
+                <h3>Contact</h3>
+
+                <p>vigneshpoojary49@gmail.com</p>
+                <p>+91 8433676326</p>
+                <p>Kundapura, Karnataka</p>
+
+                <hr>
+
+                <h3>Core Skills</h3>
+
+                <ul class="tag-list">
+                    <li>C</li>
+                    <li>C++</li>
+                    <li>HTML</li>
+                    <li>CSS</li>
+                    <li>JavaScript</li>
+                </ul>
+
+            </aside>
+
+            <!-- Main Resume Details -->
+            <div class="resume-content">
+
+                <!-- Career Objective -->
+                <section class="resume-section">
+
+                    <h2>Career Objective</h2>
+
+                    <p>
+                        To pursue opportunities that allow me
+                        to apply my knowledge, strengthen my
+                        technical skills and contribute
+                        positively to a team while continuing
+                        to learn.
+                    </p>
+
+                </section>
+
+                <!-- Education -->
+                <section class="resume-section">
+
+                    <h2>Education</h2>
+
+                    <div class="timeline">
+
+                        <div class="timeline-item">
+
+                            <span class="date">
+                                2024 – Present
+                            </span>
+
+                            <h3>
+                                B.E. / B.Tech –
+                                Computer Science Engineering
+                            </h3>
+
+                            <p>
+                                College details to be added
+                            </p>
+
+                            <p class="muted">
+                                Add your semester, CGPA or
+                                relevant coursework.
+                            </p>
+
+                        </div>
+
+                        <div class="timeline-item">
+
+                            <span class="date">
+                                2022 – 2024
+                            </span>
+
+                            <h3>
+                                Pre-University / Class XII
+                            </h3>
+
+                            <p>
+                                Bhavns College of Science,
+                                Arts and Commerce
+                            </p>
+
+                            <p class="muted">
+                                Percentage: 75%
+                            </p>
+
+                        </div>
+
+                        <div class="timeline-item">
+
+                            <span class="date">
+                                Year
+                            </span>
+
+                            <h3>SSLC / Class X</h3>
+
+                            <p>
+                                Sacred Heart Boys' High School
+                                · State Board
+                            </p>
+
+                            <p class="muted">
+                                Percentage: 70%
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </section>
+
+                <!-- Projects -->
+                <section class="resume-section">
+
+                    <h2>Projects</h2>
+
+                    <div class="project">
+
+                        <h3>
+                            Personal Resume & Bio-data Website
+                        </h3>
+
+                        <p>
+                            Designed a responsive multi-page
+                            website using HTML, CSS,
+                            JavaScript and jQuery.
+                        </p>
+
+                        <p class="muted">
+                            Technologies: HTML · CSS ·
+                            JavaScript · jQuery
+                        </p>
+
+                    </div>
+
+                    <div class="project">
+
+                        <h3>Project Title</h3>
+
+                        <p>
+                            Briefly describe your academic
+                            or personal project, your role
+                            and the outcome.
+                        </p>
+
+                    </div>
+
+                </section>
+
+                <!-- Strengths -->
+                <section class="resume-section">
+
+                    <h2>Strengths</h2>
+
+                    <p>
+                        Quick learner · Adaptable ·
+                        Responsible · Collaborative ·
+                        Positive attitude
+                    </p>
+
+                </section>
+
+                <!-- Declaration -->
+                <section class="resume-section">
+
+                    <h2>Declaration</h2>
+
+                    <p>
+                        I hereby declare that the information
+                        provided above is true and correct
+                        to the best of my knowledge.
+                    </p>
+
+                    <p class="signature">
+                        Vignesh Poojary
+                    </p>
+
+                </section>
+
+            </div>
+
+        </div>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        © <span id="year"></span>
+        Vignesh Poojary · Personal Profile Website
+    </footer>
+
+</body>
+</html>
